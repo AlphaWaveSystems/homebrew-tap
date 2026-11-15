@@ -1,24 +1,24 @@
 class Probe < Formula
   desc "E2E testing CLI for Flutter apps using ProbeScript"
   homepage "https://flutterprobe.dev"
-  version "0.26.1"
+  version "0.27.0"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
       url "https://github.com/AlphaWaveSystems/flutter-probe/releases/download/v#{version}/probe-darwin-arm64"
-      sha256 "f1333133a8a519f8a741063707ac3bdf9409ad8aa7e8d0fb2312ab07e2112aa7"
+      sha256 "3ff18b925b058611df5a8131d9d511ee174789b403e3b0858f739886902c30f3"
     end
     on_intel do
       url "https://github.com/AlphaWaveSystems/flutter-probe/releases/download/v#{version}/probe-darwin-amd64"
-      sha256 "d6f5d0fc8c06ccdfcc00267d959a796b633469673125b0fd7299118bf6964078"
+      sha256 "18cbfb5a2e5e7c295d334c6c89bedebaf54c4e85ae3e0afc648629ced49cc3c7"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/AlphaWaveSystems/flutter-probe/releases/download/v#{version}/probe-linux-amd64"
-      sha256 "dd07540c54cfe9178225f6cc8944efba8d5a54945613cdaccbd350b5f5a3135a"
+      sha256 "1bd4750c9ad374f0e06a71a96f436dbd19cca7cb08423a50b583f8acccb5a421"
     end
   end
 
