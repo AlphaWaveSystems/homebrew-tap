@@ -1,24 +1,24 @@
 class ProbeATNext < Formula
   desc "E2E testing CLI for Flutter apps using ProbeScript (canary channel)"
   homepage "https://flutterprobe.dev"
-  version "0.31.0-next.1"
+  version "0.32.0-next.1"
   license "BUSL-1.1"
 
   on_macos do
     on_arm do
       url "https://github.com/AlphaWaveSystems/flutter-probe/releases/download/v#{version}/probe-darwin-arm64"
-      sha256 "76ce6a9e723cd87ff48311c39d13b528c0e1c3380c51881b8d027f8260948209"
+      sha256 "2274f1b5fc49c315cbda72fc87207da35cd3e4c91b7962e182ec262d27dc5a03"
     end
     on_intel do
       url "https://github.com/AlphaWaveSystems/flutter-probe/releases/download/v#{version}/probe-darwin-amd64"
-      sha256 "b6cb0bf10cfe53cdd93f62a55f2390c0acd58705720199e673b5386c58887f14"
+      sha256 "e070112f7fd9a3bdc67133025106c8166ae2a131eb6fc2c9124021271412dc5e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/AlphaWaveSystems/flutter-probe/releases/download/v#{version}/probe-linux-amd64"
-      sha256 "8e38447800a95dfc9e951ac996bddc87f0377a4db197d002a0c1f8dfe840045e"
+      sha256 "8d91958aac4b52696465a0d61a422343268e1dd0e57041f2b6df992ecbb40978"
     end
   end
 
